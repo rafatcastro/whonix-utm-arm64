@@ -1,16 +1,16 @@
 # Whonix UTM ARM64 (Apple Silicon)
 
-Imagens **Whonix 18.2.4.3** (Debian 13 Trixie, `arm64`) compiladas com `derivative-maker` para **UTM** em Macs Apple Silicon, já com os discos convertidos para **`.qcow2`** (corrigindo o erro `QEMU error: drive0, #block530: Invalid argument` no UTM 4.x / APFS).
+Imagens **Whonix 18.2.4.3** (Debian 13 Trixie, `arm64`) compiladas com `derivative-maker` para **UTM** em Macs Apple Silicon, já com os discos convertidos para **`.qcow2`** (corrigindo o erro `QEMU error: drive0, #block530: Invalid argument` no UTM 4.x / APFS) e com o socket interno Gateway↔Workstation restrito a `127.0.0.1:8010` (não fica exposto na rede local).
 
-> Os arquivos `.utm.tar.gz` (~996 MB e ~1,3 GB) excedem o limite de 100 MB por arquivo do Git normal no GitHub, portanto estão hospedados na aba **Releases**:
+> Os arquivos `.utm.tar.gz` (~1,04 GB e ~1,38 GB) excedem o limite de 100 MB por arquivo do Git normal no GitHub, portanto estão hospedados na aba **Releases**:
 > 👉 **[Baixar na Release `v18.2.4.3-arm64`](https://github.com/rafatcastro/whonix-utm-arm64/releases/tag/v18.2.4.3-arm64)**
 
 ## Imagens na Release `v18.2.4.3-arm64`
 
 | Arquivo | Formato do disco | Tamanho | SHA-256 |
 | --- | --- | --- | --- |
-| `Whonix-Gateway-LXQt.utm.tar.gz` | `qcow2` | ~996 MB | `b40524925ad470631f353f52d920c6cd5b74d243cee7756167a7950aa070c709` |
-| `Whonix-Workstation-LXQt.utm.tar.gz` | `qcow2` | ~1.28 GB | `d8cd263abcb24523f58d7caff7f897058e2d998dc04f0e55eea443ae3ae5b0f1` |
+| `Whonix-Gateway-LXQt.utm.tar.gz` | `qcow2` | ~1.04 GB | `d1d2953d707f4e24bd7530fc35c5f41af41642b725fa9f99fddd290484ae3450` |
+| `Whonix-Workstation-LXQt.utm.tar.gz` | `qcow2` | ~1.38 GB | `e1e523f7baf67afaaa4fac4544152bb625ac8fc472e642ffe54952d0a3d70aa0` |
 
 ## Como baixar e importar no UTM (macOS)
 

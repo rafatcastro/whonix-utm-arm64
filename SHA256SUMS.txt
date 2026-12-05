@@ -1,2 +1,2 @@
-b40524925ad470631f353f52d920c6cd5b74d243cee7756167a7950aa070c709  Whonix-Gateway-LXQt.utm.tar.gz
-d8cd263abcb24523f58d7caff7f897058e2d998dc04f0e55eea443ae3ae5b0f1  Whonix-Workstation-LXQt.utm.tar.gz
+d1d2953d707f4e24bd7530fc35c5f41af41642b725fa9f99fddd290484ae3450  Whonix-Gateway-LXQt.utm.tar.gz
+e1e523f7baf67afaaa4fac4544152bb625ac8fc472e642ffe54952d0a3d70aa0  Whonix-Workstation-LXQt.utm.tar.gz
